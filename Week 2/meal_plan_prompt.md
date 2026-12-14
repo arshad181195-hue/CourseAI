@@ -42,7 +42,7 @@ Sunday in order. - Include breakfast, lunch, evening snack, and dinner
 for each day. - Provide realistic dish names and specific portions. -
 Add rough calorie estimates for each meal.
 
-Avoid vague entries such as: - "Healthy breakfast bowl" - "1 serving"
+Avoid vague entries such as: "Healthy breakfast bowl" - "1 serving"
 
 The dish name and portion should clearly explain what food to prepare
 and how much to eat.
