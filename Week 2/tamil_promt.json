@@ -1,0 +1,71 @@
+{
+  "instruction": "Create 3 separate images from the template below, one after another. Image 1 uses the template exactly as it is. For images 2 and 3, change only the one field listed in runs and keep every other field exactly the same, so the people, clothing, place and style stay consistent across all three.",
+  "template": {
+    "subject": {
+      "who": "a group of five Tamil young men around 18 to 21 years old, close friends",
+      "clothing": "high-waisted pleated cotton trousers in cream, grey and brown, half-sleeve bush shirts with wide flat collars in pale yellow, mint green and small checks, one in a white veshti folded up to the knees with a white shirt, leather sandals",
+      "details": "oiled hair styled with a front puff like 1950s Tamil film heroes, thin moustaches, one with a handkerchief tied around his neck, one with a leather-strap wristwatch, sleeves slightly rolled up"
+    },
+    "composition": {
+      "shot": "wide shot",
+      "lens": "35mm",
+      "angle": "eye level from the side of the road",
+      "framing": "group riding across the frame from left to right, sea and sand on the left, old red-brick college buildings on the right",
+      "aspect_ratio": "16:9"
+    },
+    "action": "riding together along the beach road, four on old black bicycles and one on a black Royal Enfield Bullet, one riding with no hands and laughing, another ringing his bicycle bell, their shirts flapping in the sea breeze",
+    "location": {
+      "place": "Marina beach road in Madras, wide empty road beside the long sandy beach, red Indo-Saracenic Presidency College and Senate House buildings along the road, wooden kattumaram boats on the sand",
+      "era": "Madras State, around 1958",
+      "time_of_day": "evening, about an hour before sunset"
+    },
+    "aesthetic": {
+      "lighting": "warm, low evening sun, soft golden light on their faces, long shadows across the road",
+      "palette": [
+        "cream",
+        "mint green",
+        "pale yellow",
+        "faded brick red",
+        "sea blue-grey",
+        "sand beige"
+      ],
+      "style": "realistic film still with the look of 1950s Eastmancolor Tamil cinema, soft warm colours, light film grain"
+    },
+    "avoid": [
+      "helmets or riding gear",
+      "modern bikes, scooters, cars, buses or autorickshaws",
+      "jeans, t-shirts, hoodies, sneakers, modern sunglasses, mobile phones",
+      "the modern Marina lighthouse, high-rise buildings, street lamps, flex banners",
+      "the name Chennai on any sign",
+      "North Indian clothing",
+      "over-saturated colours or postcard look",
+      "text, watermarks, logos",
+      "extra fingers, distorted hands or wheels"
+    ]
+  },
+  "runs": [
+    {
+      "output": "image_1",
+      "change": "none - base template"
+    },
+    {
+      "output": "image_2",
+      "field": "location.time_of_day",
+      "value": "early morning, sun rising over the sea, empty road"
+    },
+    {
+      "output": "image_3",
+      "field": "composition.shot",
+      "value": "close-up of two friends on bicycles side by side, laughing"
+    }
+  ],
+  "video_run": {
+    "field": "action",
+    "value": {
+      "subject_motion": "the friends ride past side by side, one lets go of the handlebars and raises his arms, shirts flapping in the sea breeze",
+      "camera_move": "smooth tracking shot moving alongside the group",
+      "duration_seconds": 5
+    },
+    "note": "use only in a video tool, not for the 3 images"
+  }
+}
